@@ -1,0 +1,35 @@
+# PDF to Word
+
+> Convert PDFs, including scanned PDFs, to editable Word (.docx) and Excel (.xlsx) files on iPhone and iPad. Everything runs on the device: no upload, no account, no page limit. Converting and previewing are free; saving and sharing need PDF to Word Pro.
+
+PDF to Word is made by Warif Rishi (RiverFlow Apps), an independent iOS developer.
+
+- Download: coming soon to the App Store
+- Website: https://rishi420.github.io/pdf-to-word/
+- Privacy policy: https://rishi420.github.io/pdf-to-word/privacy.html
+
+## Features
+
+- Real Word files: PDF to .docx with editable text, not pictures of text. Paragraphs, headings, bold and italic, colours, images and tables are kept.
+- Scanned PDFs and photos: Pages without text are read with on-device text recognition (OCR), including tables.
+- Tables to Excel: Save the tables in a PDF as an .xlsx file, with numbers as real numbers you can add up.
+- See it before you pay: Converting and previewing the result are free. You pay only to save or share the file.
+- Private and offline: Your files are converted on your iPhone and never uploaded. No server, no account, no page limit.
+- Fast: A 40-page text PDF converts in about half a second on an iPhone 13.
+- Bangla PDFs: Old Bijoy-font Bangla text is turned into normal Unicode Bangla so it reads correctly in Word.
+- Works with your iPhone: Open PDFs from Files, Photos, the camera scanner or the Share sheet, and convert from Shortcuts.
+
+## Guides
+
+- [How to convert a PDF to Word on iPhone](https://rishi420.github.io/pdf-to-word/convert-pdf-to-word-on-iphone.html): Turn any PDF into an editable Word document on your iPhone, without uploading it anywhere.
+- [How to turn a scanned PDF into editable Word text](https://rishi420.github.io/pdf-to-word/scanned-pdf-to-word-on-iphone.html): Scanned PDFs are pictures of pages. Here is how to get editable text out of them on iPhone.
+- [How to get a table from a PDF into Excel on iPhone](https://rishi420.github.io/pdf-to-word/pdf-table-to-excel-on-iphone.html): Copying a PDF table usually gives a jumble. Here is how to get real rows, columns and numbers.
+
+## Other apps by the same developer
+
+- [PDF Merge](https://rishi420.github.io/pdf-merge/): to merge, split and compress PDFs
+- [PDF Pencil](https://rishi420.github.io/pdf-pencil/): to fill out and sign PDF forms
+- [Live Text Scanner](https://rishi420.github.io/live-text-scanner/): to scan text from paper and photos
+- [Reader](https://rishi420.github.io/reader/): to listen to PDFs and web pages
+- [Chore Wall](https://rishi420.github.io/chore-wall/): a chore chart and rewards app for kids
+- [Private Player](https://rishi420.github.io/private-player/): a private media player for Apple TV
